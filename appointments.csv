@@ -1,0 +1,201 @@
+appointment_id,department,weekday,time_slot,days_booked_ahead,sms_sent,no_show
+APT0001,General,Thursday,Morning,2,No,No
+APT0002,Paediatrics,Thursday,Morning,5,No,No
+APT0003,Eye Care,Tuesday,Afternoon,13,Yes,No
+APT0004,Paediatrics,Monday,Morning,2,No,No
+APT0005,General,Monday,Morning,2,No,No
+APT0006,Eye Care,Friday,Evening,6,Yes,No
+APT0007,Physio,Thursday,Afternoon,5,Yes,No
+APT0008,Physio,Tuesday,Morning,14,Yes,Yes
+APT0009,Physio,Friday,Morning,7,Yes,No
+APT0010,General,Wednesday,Afternoon,7,Yes,No
+APT0011,Physio,Friday,Morning,17,Yes,No
+APT0012,Paediatrics,Tuesday,Afternoon,13,Yes,No
+APT0013,Dental,Monday,Afternoon,12,No,No
+APT0014,Eye Care,Monday,Afternoon,0,No,No
+APT0015,Dental,Tuesday,Morning,0,No,No
+APT0016,Dental,Monday,Afternoon,6,No,No
+APT0017,General,Thursday,Morning,2,Yes,Yes
+APT0018,Eye Care,Thursday,Morning,4,Yes,Yes
+APT0019,Paediatrics,Monday,Morning,19,Yes,No
+APT0020,General,Monday,Morning,28,No,Yes
+APT0021,Paediatrics,Monday,Afternoon,21,Yes,Yes
+APT0022,Dental,Tuesday,Evening,3,No,No
+APT0023,Paediatrics,Wednesday,Afternoon,3,No,No
+APT0024,Physio,Tuesday,Afternoon,5,No,No
+APT0025,Dental,Monday,Morning,0,No,Yes
+APT0026,Physio,Monday,Morning,1,Yes,No
+APT0027,Eye Care,Wednesday,Morning,5,Yes,No
+APT0028,Dental,Wednesday,Evening,0,Yes,No
+APT0029,General,Friday,Morning,1,No,No
+APT0030,Eye Care,Saturday,Morning,13,Yes,No
+APT0031,General,Tuesday,Afternoon,2,Yes,No
+APT0032,Dental,Monday,Afternoon,29,Yes,Yes
+APT0033,General,Wednesday,Evening,9,Yes,No
+APT0034,Dental,Friday,Morning,4,No,No
+APT0035,Paediatrics,Friday,Morning,14,Yes,No
+APT0036,Dental,Friday,Evening,14,Yes,No
+APT0037,Physio,Tuesday,Afternoon,10,Yes,No
+APT0038,Eye Care,Tuesday,Morning,2,Yes,No
+APT0039,Physio,Wednesday,Evening,12,Yes,No
+APT0040,General,Saturday,Afternoon,11,Yes,No
+APT0041,Paediatrics,Thursday,Morning,10,Yes,No
+APT0042,Physio,Thursday,Evening,12,Yes,No
+APT0043,Dental,Thursday,Morning,21,No,No
+APT0044,General,Thursday,Morning,14,Yes,No
+APT0045,General,Monday,Evening,21,Yes,Yes
+APT0046,General,Friday,Evening,20,Yes,Yes
+APT0047,Paediatrics,Wednesday,Evening,28,No,No
+APT0048,Dental,Wednesday,Afternoon,13,Yes,No
+APT0049,General,Tuesday,Morning,22,No,No
+APT0050,General,Wednesday,Morning,21,Yes,No
+APT0051,Paediatrics,Friday,Afternoon,8,No,No
+APT0052,Paediatrics,Wednesday,Afternoon,23,Yes,No
+APT0053,Paediatrics,Thursday,Evening,1,Yes,Yes
+APT0054,Paediatrics,Monday,Morning,11,No,Yes
+APT0055,General,Tuesday,Morning,0,No,No
+APT0056,Dental,Saturday,Morning,19,No,No
+APT0057,General,Wednesday,Morning,5,No,Yes
+APT0058,Dental,Saturday,Afternoon,3,Yes,No
+APT0059,General,Monday,Afternoon,10,Yes,No
+APT0060,Eye Care,Friday,Evening,7,Yes,No
+APT0061,General,Thursday,Evening,11,No,No
+APT0062,Dental,Tuesday,Afternoon,15,No,Yes
+APT0063,Paediatrics,Tuesday,Morning,6,Yes,No
+APT0064,Dental,Wednesday,Morning,3,Yes,No
+APT0065,Eye Care,Tuesday,Afternoon,11,No,No
+APT0066,Physio,Tuesday,Afternoon,4,Yes,No
+APT0067,General,Saturday,Afternoon,14,Yes,No
+APT0068,General,Thursday,Morning,4,Yes,No
+APT0069,Paediatrics,Friday,Afternoon,7,No,No
+APT0070,Eye Care,Monday,Morning,4,Yes,No
+APT0071,Physio,Monday,Morning,27,No,Yes
+APT0072,Dental,Sunday,Morning,4,Yes,No
+APT0073,Eye Care,Monday,Morning,11,Yes,No
+APT0074,Dental,Thursday,Afternoon,21,Yes,Yes
+APT0075,Eye Care,Friday,Evening,9,Yes,No
+APT0076,General,Thursday,Evening,16,No,No
+APT0077,Eye Care,Monday,Evening,6,Yes,No
+APT0078,Dental,Monday,Afternoon,26,Yes,No
+APT0079,General,Tuesday,Afternoon,16,Yes,Yes
+APT0080,Paediatrics,Saturday,Morning,7,Yes,No
+APT0081,General,Thursday,Afternoon,12,Yes,No
+APT0082,General,Monday,Afternoon,15,Yes,No
+APT0083,Paediatrics,Wednesday,Morning,13,Yes,No
+APT0084,Paediatrics,Tuesday,Afternoon,3,Yes,No
+APT0085,Paediatrics,Tuesday,Afternoon,24,No,No
+APT0086,Paediatrics,Tuesday,Afternoon,7,Yes,No
+APT0087,Physio,Monday,Afternoon,19,No,Yes
+APT0088,Dental,Tuesday,Morning,3,No,No
+APT0089,Physio,Monday,Afternoon,2,No,No
+APT0090,Dental,Tuesday,Morning,4,Yes,No
+APT0091,General,Thursday,Morning,11,No,Yes
+APT0092,Paediatrics,Tuesday,Morning,5,Yes,Yes
+APT0093,Paediatrics,Thursday,Morning,23,Yes,Yes
+APT0094,Eye Care,Friday,Afternoon,11,Yes,No
+APT0095,Eye Care,Wednesday,Morning,22,Yes,No
+APT0096,Dental,Monday,Evening,16,No,No
+APT0097,Eye Care,Thursday,Morning,1,No,No
+APT0098,Dental,Friday,Morning,8,No,Yes
+APT0099,Eye Care,Friday,Evening,14,No,No
+APT0100,Paediatrics,Thursday,Morning,7,No,No
+APT0101,Eye Care,Tuesday,Afternoon,18,Yes,No
+APT0102,Physio,Thursday,Evening,22,Yes,No
+APT0103,General,Tuesday,Afternoon,24,Yes,Yes
+APT0104,Physio,Tuesday,Afternoon,19,Yes,No
+APT0105,Eye Care,Wednesday,Afternoon,18,Yes,No
+APT0106,Eye Care,Monday,Morning,3,No,No
+APT0107,Dental,Monday,Morning,0,Yes,No
+APT0108,Physio,Friday,Morning,14,No,No
+APT0109,Dental,Monday,Evening,5,Yes,No
+APT0110,Physio,Monday,Afternoon,8,Yes,No
+APT0111,General,Monday,Morning,18,Yes,No
+APT0112,Paediatrics,Thursday,Evening,2,No,No
+APT0113,Physio,Thursday,Afternoon,4,Yes,No
+APT0114,Physio,Wednesday,Morning,2,No,Yes
+APT0115,Eye Care,Thursday,Morning,25,Yes,No
+APT0116,Paediatrics,Wednesday,Afternoon,2,Yes,No
+APT0117,Paediatrics,Monday,Afternoon,1,Yes,No
+APT0118,General,Friday,Afternoon,6,Yes,No
+APT0119,Physio,Tuesday,Afternoon,22,No,No
+APT0120,Eye Care,Thursday,Afternoon,8,No,No
+APT0121,Paediatrics,Tuesday,Morning,1,Yes,No
+APT0122,Physio,Wednesday,Morning,2,No,Yes
+APT0123,General,Monday,Morning,29,Yes,No
+APT0124,Dental,Tuesday,Morning,22,No,Yes
+APT0125,Dental,Tuesday,Morning,1,Yes,No
+APT0126,General,Monday,Afternoon,1,Yes,No
+APT0127,Physio,Friday,Afternoon,18,Yes,No
+APT0128,General,Wednesday,Afternoon,4,Yes,No
+APT0129,Physio,Tuesday,Morning,2,Yes,No
+APT0130,Dental,Monday,Afternoon,5,Yes,Yes
+APT0131,Dental,Friday,Afternoon,11,No,No
+APT0132,Paediatrics,Wednesday,Afternoon,12,Yes,No
+APT0133,General,Monday,Morning,17,Yes,No
+APT0134,Eye Care,Wednesday,Evening,6,No,No
+APT0135,Eye Care,Sunday,Morning,29,Yes,No
+APT0136,Paediatrics,Tuesday,Morning,13,Yes,Yes
+APT0137,Paediatrics,Tuesday,Afternoon,8,Yes,No
+APT0138,Physio,Monday,Afternoon,12,No,No
+APT0139,Paediatrics,Monday,Afternoon,4,No,No
+APT0140,Physio,Monday,Evening,1,No,No
+APT0141,Dental,Monday,Morning,20,Yes,Yes
+APT0142,Dental,Saturday,Afternoon,12,No,No
+APT0143,Dental,Tuesday,Evening,24,Yes,No
+APT0144,Physio,Friday,Evening,8,Yes,Yes
+APT0145,Paediatrics,Friday,Morning,19,Yes,No
+APT0146,Dental,Friday,Evening,4,Yes,Yes
+APT0147,Dental,Monday,Evening,9,No,Yes
+APT0148,Physio,Thursday,Afternoon,4,No,No
+APT0149,Physio,Wednesday,Morning,2,Yes,No
+APT0150,Eye Care,Wednesday,Morning,4,Yes,Yes
+APT0151,Paediatrics,Tuesday,Morning,15,No,Yes
+APT0152,General,Sunday,Morning,14,Yes,No
+APT0153,Paediatrics,Friday,Afternoon,8,No,Yes
+APT0154,Dental,Sunday,Afternoon,1,Yes,Yes
+APT0155,Eye Care,Friday,Morning,14,Yes,No
+APT0156,Paediatrics,Tuesday,Afternoon,26,No,No
+APT0157,Physio,Tuesday,Morning,3,No,Yes
+APT0158,Physio,Sunday,Morning,8,No,No
+APT0159,General,Thursday,Morning,11,Yes,No
+APT0160,Eye Care,Monday,Afternoon,19,Yes,Yes
+APT0161,Physio,Tuesday,Evening,13,Yes,No
+APT0162,Paediatrics,Monday,Morning,2,No,No
+APT0163,General,Friday,Morning,24,Yes,Yes
+APT0164,Eye Care,Wednesday,Evening,14,No,No
+APT0165,Dental,Friday,Evening,1,No,No
+APT0166,Paediatrics,Friday,Morning,2,Yes,No
+APT0167,Dental,Wednesday,Afternoon,17,Yes,No
+APT0168,Dental,Friday,Afternoon,1,Yes,No
+APT0169,Eye Care,Tuesday,Afternoon,14,Yes,No
+APT0170,Physio,Monday,Morning,5,No,No
+APT0171,Paediatrics,Tuesday,Evening,8,No,No
+APT0172,General,Thursday,Morning,22,Yes,Yes
+APT0173,Eye Care,Monday,Morning,10,No,Yes
+APT0174,Dental,Saturday,Morning,22,Yes,No
+APT0175,Dental,Monday,Morning,9,No,No
+APT0176,Paediatrics,Friday,Afternoon,3,Yes,No
+APT0177,Paediatrics,Saturday,Morning,24,Yes,No
+APT0178,Paediatrics,Tuesday,Morning,9,No,No
+APT0179,Physio,Monday,Afternoon,27,No,Yes
+APT0180,Physio,Thursday,Morning,10,No,Yes
+APT0181,Physio,Wednesday,Morning,25,Yes,Yes
+APT0182,Paediatrics,Monday,Evening,11,Yes,No
+APT0183,General,Thursday,Morning,18,Yes,No
+APT0184,Paediatrics,Thursday,Morning,4,Yes,No
+APT0185,Dental,Monday,Afternoon,15,Yes,Yes
+APT0186,Paediatrics,Wednesday,Afternoon,4,Yes,No
+APT0187,Eye Care,Wednesday,Morning,12,No,No
+APT0188,Eye Care,Thursday,Morning,6,No,No
+APT0189,Physio,Thursday,Afternoon,11,Yes,No
+APT0190,Paediatrics,Tuesday,Evening,10,No,Yes
+APT0191,Physio,Thursday,Afternoon,14,Yes,No
+APT0192,Dental,Tuesday,Morning,18,Yes,No
+APT0193,Eye Care,Monday,Afternoon,30,No,No
+APT0194,General,Tuesday,Afternoon,5,Yes,No
+APT0195,General,Sunday,Morning,3,Yes,No
+APT0196,Dental,Saturday,Morning,9,Yes,Yes
+APT0197,Dental,Thursday,Afternoon,13,Yes,No
+APT0198,Dental,Thursday,Afternoon,3,Yes,No
+APT0199,Eye Care,Wednesday,Evening,22,No,No
+APT0200,Dental,Thursday,Afternoon,2,No,No
