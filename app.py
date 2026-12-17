@@ -6,6 +6,10 @@ import groq
 import pandas as pd
 import streamlit as st
 from groq import Groq
+import os, subprocess, sys
+
+if not os.path.exists("sample_data/appointments.csv"):
+    subprocess.run([sys.executable, "generate_sample.py"], check=True)
 
 # ---------- Constants ----------
 MODEL = "openai/gpt-oss-20b"
